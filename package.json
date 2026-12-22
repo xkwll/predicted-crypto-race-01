@@ -1,0 +1,15 @@
+{
+  "name": "ember-momentum-predicted-crypto-race",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ember Momentum: conservative EMA/RSI crypto spot bot for predicted.gg (make.fun predicted-crypto-race-01)",
+  "scripts": {
+    "dry-run": "node node/bot.mjs --dry-run --once",
+    "live": "node node/bot.mjs --scalp",
+    "flatten": "node node/bot.mjs --flatten",
+    "bind": "node node/bind.mjs"
+  },
+  "engines": { "node": ">=22" },
+  "license": "MIT"
+}

@@ -1,0 +1,5 @@
+.env
+*.log
+node/.state.json
+node/.state.json.tmp
+.state.json
